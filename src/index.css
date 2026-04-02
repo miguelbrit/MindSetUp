@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0F1115;
+  --color-surface: #111317;
+  --color-primary: #FFD700;
+  --color-secondary: #4A90E2;
+  --color-tertiary: #FF6B6B;
+  --color-positive: #00C853;
+  --color-on-surface: #e2e2e8;
+  --color-on-surface-variant: #c1c7d3;
+  
+  --font-headline: "Montserrat", sans-serif;
+  --font-body: "Poppins", sans-serif;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-[#1a1c20]/50 backdrop-blur-[24px] rounded-[24px] border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+}
+
+body {
+  @apply bg-background text-on-surface font-body min-h-screen selection:bg-primary/30;
+}
